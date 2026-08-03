@@ -1,0 +1,6 @@
+{
+  "name": "YouTube All Subscriptions",
+  "description": "Replica of YouTube's All Subscriptions feed page (youtube.com/feed/channels) with channel grids, sorting, filters, notification settings, recent video previews, channel discovery, and authentic dark/light mode toggle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
